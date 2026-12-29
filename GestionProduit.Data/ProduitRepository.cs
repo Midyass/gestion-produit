@@ -1,0 +1,22 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace GestionProduit.Data
+{
+    public class ProduitRepository
+    {
+        public readonly ApplicationDbContext _context;
+
+        public ProduitRepository(ApplicationDbContext context)
+        {
+            _context = context;
+        }
+
+        public void Ajouter(Produit produit)
+        {
+            _context.Produits.Add(produit);
+            _context.SaveChanges();
+        }
+    }
+}
