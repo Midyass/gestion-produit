@@ -2,7 +2,7 @@
 
 #nullable disable
 
-namespace GestionProduit.Data.Migrations
+namespace GestionProduit.Infrastructure.Persistence.Migrations
 {
     /// <inheritdoc />
     public partial class initialCreate : Migration

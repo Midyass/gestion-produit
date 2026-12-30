@@ -1,8 +1,9 @@
-﻿using System;
+﻿using GestionProduit.Domain.Entities;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace GestionProduit.Data
+namespace GestionProduit.Application.Ports.Out
 {
     public interface IProduitRepository
     {

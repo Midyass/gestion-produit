@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\GestionProduit.Data\GestionProduit.Data.csproj" />
+    <ProjectReference Include="..\GestionProduit.Application\GestionProduit.Application.csproj" />
   </ItemGroup>
 
 </Project>

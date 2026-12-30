@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace GestionProduit.Data
+namespace GestionProduit.Domain.Entities
 {
     public class Produit
     {

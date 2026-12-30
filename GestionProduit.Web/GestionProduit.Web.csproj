@@ -20,6 +20,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\GestionProduit.Business\GestionProduit.Business.csproj" />
+    <ProjectReference Include="..\GestionProduit.Infrastructure\GestionProduit.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>

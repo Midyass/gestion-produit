@@ -1,21 +1,21 @@
-﻿using GestionProduit.Business;
-using GestionProduit.Data;
+﻿using GestionProduit.Application.Ports.In;
+using GestionProduit.Domain.Entities;
 using Microsoft.AspNetCore.Mvc;
 
 namespace GestionProduit.Web.Controllers
 {
     public class ProduitController : Controller
     {
-        public readonly ProduitService _service;
+        public readonly IProduitService _service;
 
-        public ProduitController(ProduitService service)
+        public ProduitController(IProduitService service)
         {
             _service = service;
         }
 
         public IActionResult Index()
         {
-            var produits = _service.GetAll();
+            var produits = _service.GetAllProduits();
             return View(produits);
         }
 
@@ -35,7 +35,7 @@ namespace GestionProduit.Web.Controllers
 
             try
             {
-                _service.Ajouter(produit);
+                _service.AjouterProduit(produit);
                 return RedirectToAction("Index");
 
             }catch(Exception ex) {

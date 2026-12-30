@@ -1,9 +1,10 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using GestionProduit.Domain.Entities;
+using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace GestionProduit.Data
+namespace GestionProduit.Infrastructure.Persistence
 {
     public class ApplicationDbContext : DbContext
     {

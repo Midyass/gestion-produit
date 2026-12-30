@@ -1,5 +1,8 @@
 using GestionProduit.Business;
-using GestionProduit.Data;
+using GestionProduit.Application.Ports.In;
+using GestionProduit.Application.Ports.Out;
+using GestionProduit.Infrastructure.Persistence;
+using GestionProduit.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -11,7 +14,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
-builder.Services.AddScoped<ProduitService>();
+builder.Services.AddScoped<IProduitService, ProduitService>();
 //builder.Services.AddScoped<IProduitRepository, ProduitRepository>();
 builder.Services.AddSingleton<IProduitRepository,ProduitRepositoryMemoire>();
 
