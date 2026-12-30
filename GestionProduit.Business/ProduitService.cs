@@ -7,9 +7,9 @@ namespace GestionProduit.Business
 {
     public class ProduitService
     {
-         public readonly ProduitRepositoryMemoire _repository;
+         public readonly IProduitRepository _repository;
             
-        public ProduitService(ProduitRepositoryMemoire  repository)
+        public ProduitService(IProduitRepository  repository)
         {
             _repository = repository;
         }

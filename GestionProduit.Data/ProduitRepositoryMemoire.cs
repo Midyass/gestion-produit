@@ -4,7 +4,7 @@ using System.Text;
 
 namespace GestionProduit.Data
 {
-    public class ProduitRepositoryMemoire
+    public class ProduitRepositoryMemoire : IProduitRepository
     {
         private readonly List<Produit> _produits = new();
 
@@ -16,7 +16,7 @@ namespace GestionProduit.Data
 
         }
 
-        public List<Produit> GetAll()
+        public IEnumerable<Produit> GetAll()
         {
             return _produits.ToList();
         }

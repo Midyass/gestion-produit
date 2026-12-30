@@ -4,7 +4,7 @@ using System.Text;
 
 namespace GestionProduit.Data
 {
-    public class ProduitRepository
+    public class ProduitRepository : IProduitRepository
     {
         public readonly ApplicationDbContext _context;
 

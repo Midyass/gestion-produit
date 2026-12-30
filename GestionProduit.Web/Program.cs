@@ -12,8 +12,8 @@ builder.Services.AddControllersWithViews();
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 builder.Services.AddScoped<ProduitService>();
-//builder.Services.AddScoped<ProduitRepository>();
-builder.Services.AddSingleton<ProduitRepositoryMemoire>();
+//builder.Services.AddScoped<IProduitRepository, ProduitRepository>();
+builder.Services.AddSingleton<IProduitRepository,ProduitRepositoryMemoire>();
 
 var app = builder.Build();
 
