@@ -33,8 +33,16 @@ namespace GestionProduit.Web.Controllers
                 return View(produit);
             }
 
-            _service.Ajouter(produit);
-            return RedirectToAction("Index");
+            try
+            {
+                _service.Ajouter(produit);
+                return RedirectToAction("Index");
+
+            }catch(Exception ex) {
+                ModelState.AddModelError(string.Empty, ex.Message);
+                return View(produit);
+            }
+
         }
 
         

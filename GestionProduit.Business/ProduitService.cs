@@ -7,9 +7,9 @@ namespace GestionProduit.Business
 {
     public class ProduitService
     {
-         public readonly ProduitRepository _repository;
+         public readonly ProduitRepositoryMemoire _repository;
             
-        public ProduitService(ProduitRepository repository)
+        public ProduitService(ProduitRepositoryMemoire  repository)
         {
             _repository = repository;
         }
@@ -18,7 +18,6 @@ namespace GestionProduit.Business
         {
             return _repository.GetAll();
         }
-
         public void Ajouter(Produit produit)
         {
             if (produit.Prix < 0) throw new ArgumentException("Le prix du produit ne peut pas être négatif.");
