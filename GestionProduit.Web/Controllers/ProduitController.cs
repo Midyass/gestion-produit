@@ -13,12 +13,31 @@ namespace GestionProduit.Web.Controllers
             _service = service;
         }
 
+        public IActionResult Index()
+        {
+            var produits = _service.GetAll();
+            return View(produits);
+        }
+
+        [HttpGet]
+        public IActionResult Create()
+        {
+            return View();
+        }
+
         [HttpPost]
         public IActionResult Create(Produit produit)
         {
+            if(!ModelState.IsValid)
+            {
+                return View(produit);
+            }
+
             _service.Ajouter(produit);
             return RedirectToAction("Index");
         }
+
+        
 
     }
 }

@@ -1,5 +1,9 @@
 <Solution>
+  <Project Path="GestionProduit.Application/GestionProduit.Application.csproj" />
   <Project Path="GestionProduit.Business/GestionProduit.Business.csproj" />
   <Project Path="GestionProduit.Data/GestionProduit.Data.csproj" />
+  <Project Path="GestionProduit.Domain/GestionProduit.Domain.csproj" />
+  <Project Path="GestionProduit.Infrastructure/GestionProduit.Infrastructure.csproj" />
+  <Project Path="GestionProduit.Test/GestionProduit.Test.csproj" />
   <Project Path="GestionProduit.Web/GestionProduit.Web.csproj" />
 </Solution>

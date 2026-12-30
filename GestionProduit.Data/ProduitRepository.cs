@@ -13,6 +13,12 @@ namespace GestionProduit.Data
             _context = context;
         }
 
+
+        public IEnumerable<Produit> GetAll()
+        {
+            return _context.Produits;
+        }
+
         public void Ajouter(Produit produit)
         {
             _context.Produits.Add(produit);

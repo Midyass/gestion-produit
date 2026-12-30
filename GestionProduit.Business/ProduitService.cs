@@ -14,6 +14,11 @@ namespace GestionProduit.Business
             _repository = repository;
         }
 
+        public IEnumerable<Produit> GetAll()
+        {
+            return _repository.GetAll();
+        }
+
         public void Ajouter(Produit produit)
         {
             if (produit.Prix < 0) throw new ArgumentException("Le prix du produit ne peut pas être négatif.");
