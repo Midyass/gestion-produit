@@ -1,0 +1,19 @@
+@model IEnumerable<GestionProduit.Data.Produit>
+@{
+    ViewData["Title"] = "Produits";
+}
+
+<h1>Produits</h1>
+<a asp-action="Create" class="btn btn-primary mb-3">Nouveau produit</a>
+
+<table class="table">
+    <thead>
+        <tr><th>Nom</th><th>Prix</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr><td>@p.Nom</td><td>@p.Prix</td></tr>
+        }
+    </tbody>
+</table>
